@@ -1,4 +1,0 @@
-# Static global tools with no brew formula, installed through mise backends
-[tools]
-"pipx:trafilatura" = "latest"
-"go:github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs" = "latest"
