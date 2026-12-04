@@ -1,0 +1,7 @@
+[env]
+SSH_AUTH_SOCK = "$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+
+# Written into a managed region of ~/.ssh/config. The Include lines above it
+# (OrbStack, Colima, 1Password) are added by those apps and stay unmanaged.
+[bootstrap.ssh.config."*"]
+identity_agent = "1password"

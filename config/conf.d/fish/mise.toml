@@ -1,0 +1,3 @@
+[dotfiles]
+"~/.config/fish/config.fish" = { mode = "track" }
+"~/.config/fish/fish_plugins" = { mode = "track" }
