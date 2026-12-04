@@ -10,4 +10,5 @@ builtin = "history-watch"
 "~/.config/mise" = { mode = "track" }
 
 [tools]
+gh = "latest"
 terraform = "latest"
