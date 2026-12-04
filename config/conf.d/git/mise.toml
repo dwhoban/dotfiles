@@ -6,6 +6,13 @@
 # Public keys only; referenced by gpg.ssh.allowedSignersFile for signature checks
 "~/.ssh/allowed_signers" = { mode = "track" }
 
+[bootstrap.packages]
+"brew:git" = "latest"
+"brew:git-delta" = "latest"
+"brew:gh" = "latest"
+"brew:glab" = "latest"
+"brew:gnupg" = "latest"
+
 [bootstrap.settings.git]
 user.name = "Dan Hoban"
 user.email = "5687870+dwhoban@users.noreply.github.com"
