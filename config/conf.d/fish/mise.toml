@@ -2,10 +2,10 @@
 "~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/fish/fish_plugins" = { mode = "track" }
 
+[bootstrap.packages]
+# Shells and prompt
+"brew:fish" = "latest"
+"brew:fisher" = "latest"
+
 [bootstrap.user]
 login_shell = "/opt/homebrew/bin/fish"
-
-# Fallback completions from man pages for tools without a completion file
-[bootstrap.hooks.post-tools]
-description = "Regenerate fish completions from man pages"
-run = "fish -c fish_update_completions >/dev/null"
