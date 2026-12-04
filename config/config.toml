@@ -7,6 +7,7 @@ builtin = "history-watch"
 
 [dotfiles]
 "~/.config/fish/config.fish" = { mode = "track" }
+"~/.config/fish/fish_plugins" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
 
 [tools]
