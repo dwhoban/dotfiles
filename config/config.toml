@@ -10,6 +10,16 @@ builtin = "history-watch"
 "~/.config/fish/fish_plugins" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
 
+[env]
+EDITOR = "zed --wait"
+GOPATH = "$HOME/.go"
+SSH_AUTH_SOCK = "$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+VISUAL = "zed --wait"
+XDG_CACHE_HOME = "${HOME}/.cache"
+XDG_CONFIG_HOME = "${HOME}/.config"
+XDG_DATA_HOME = "${HOME}/.local/share"
+XDG_STATE_HOME = "${HOME}/.local/state"
+
 [tools]
 gh = "latest"
 terraform = "latest"
