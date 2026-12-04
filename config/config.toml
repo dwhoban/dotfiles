@@ -10,18 +10,7 @@ XDG_CONFIG_HOME = "${HOME}/.config"
 XDG_DATA_HOME = "${HOME}/.local/share"
 XDG_STATE_HOME = "${HOME}/.local/state"
 
-# Global defaults for versions a project may override.
-# Static machine deps (brew) live in conf.d/packages; module dotfiles in conf.d/<name>.
-[tools]
-go = "1.25.14"
-rust = "latest"
-terraform = "latest"
-opentofu = "latest"
-# No completion file ships with mise installs: generate it on each install/upgrade
-golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fish/vendor_completions.d && golangci-lint completion fish > ~/.local/share/fish/vendor_completions.d/golangci-lint.fish" }
-# Static global tools with no brew formula, installed through mise backends
-"pipx:trafilatura" = "latest"
-"go:github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs" = "latest"
+# All tools and packages live in conf.d/packages; module dotfiles in conf.d/<name>.
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }

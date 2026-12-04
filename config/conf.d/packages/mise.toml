@@ -1,4 +1,18 @@
-# All static machine dependencies (brew). Versions a project may override go in [tools] instead.
+# Every tool and package this machine installs.
+
+# mise tools: global defaults for versions a project may override
+[tools]
+go = "latest"
+rust = "latest"
+terraform = "latest"
+opentofu = "latest"
+# No completion file ships with mise installs: generate it on each install/upgrade
+golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fish/vendor_completions.d && golangci-lint completion fish > ~/.local/share/fish/vendor_completions.d/golangci-lint.fish" }
+# Static global tools with no brew formula, installed through mise backends
+"pipx:trafilatura" = "latest"
+"go:github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs" = "latest"
+
+# brew: static machine dependencies
 [bootstrap.packages]
 # Shells and prompt
 "brew:fish" = "latest"
