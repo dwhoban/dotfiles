@@ -20,6 +20,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/ghostty/config",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/git/github.gitconfig",
       "autosave": true,
       "encrypt": false,
