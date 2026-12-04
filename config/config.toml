@@ -3,7 +3,7 @@ experimental = true
 
 [env]
 EDITOR = "zed --wait"
-GOPATH = "$HOME/.go"
+
 VISUAL = "zed --wait"
 XDG_CACHE_HOME = "${HOME}/.cache"
 XDG_CONFIG_HOME = "${HOME}/.config"
