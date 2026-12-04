@@ -10,11 +10,8 @@ XDG_CONFIG_HOME = "${HOME}/.config"
 XDG_DATA_HOME = "${HOME}/.local/share"
 XDG_STATE_HOME = "${HOME}/.local/state"
 
-[tools]
-gh = "latest"
-terraform = "latest"
-
-# Module-specific dotfiles live in conf.d/<name>/mise.toml (always loaded)
+# Tools, packages and module-specific dotfiles live in conf.d/<name>/mise.toml (always loaded).
+# [tools] = versions a project may override; [bootstrap.packages] (brew) = static machine deps.
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
 

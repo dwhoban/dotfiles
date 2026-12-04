@@ -1,0 +1,10 @@
+[bootstrap.packages]
+"brew-cask:1password@beta" = "latest"
+"brew-cask:1password-cli@beta" = "latest"
+"brew-cask:cloudflare-warp@beta" = "latest"
+"brew-cask:ghostty" = { adopt = true }
+"brew-cask:obsidian" = { adopt = true }
+"brew-cask:sabnzbd" = "latest"
+"brew-cask:utm@beta" = "latest"
+"brew-cask:zed" = { adopt = true }
+"brew-cask:zen" = { adopt = true }

@@ -1,0 +1,5 @@
+[bootstrap.packages]
+"brew:colima" = "latest"
+"brew:docker" = "latest"
+"brew:docker-buildx" = "latest"
+"brew-cask:orbstack" = "latest"

@@ -1,0 +1,6 @@
+[tools]
+terraform = "latest"
+opentofu = "latest"
+
+[bootstrap.packages]
+"brew:atmos" = "latest"
