@@ -6,6 +6,13 @@
 # Shells and prompt
 "brew:fish" = "latest"
 "brew:fisher" = "latest"
+"brew:starship" = "latest"
+"brew:bash" = "latest"
+"brew:zsh" = "latest"
+"brew:zoxide" = "latest"
+"brew:bat" = "latest"
+"brew:eza" = "latest"
+"brew:ripgrep" = "latest"
 
 [bootstrap.user]
 login_shell = "/opt/homebrew/bin/fish"
