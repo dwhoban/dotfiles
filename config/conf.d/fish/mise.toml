@@ -2,18 +2,6 @@
 "~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/fish/fish_plugins" = { mode = "track" }
 
-[bootstrap.packages]
-"brew:fish" = "latest"
-"brew:fisher" = "latest"
-"brew:starship" = "latest"
-"brew:zoxide" = "latest"
-"brew:eza" = "latest"
-"brew:bat" = "latest"
-"brew:ripgrep" = "latest"
-# Other shells
-"brew:bash" = "latest"
-"brew:zsh" = "latest"
-
 [bootstrap.user]
 login_shell = "/opt/homebrew/bin/fish"
 

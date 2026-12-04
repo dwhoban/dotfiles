@@ -1,0 +1,53 @@
+# All static machine dependencies (brew). Versions a project may override go in [tools] instead.
+[bootstrap.packages]
+# Shells and prompt
+"brew:fish" = "latest"
+"brew:fisher" = "latest"
+"brew:bash" = "latest"
+"brew:zsh" = "latest"
+"brew:starship" = "latest"
+"brew:zoxide" = "latest"
+# CLI utilities
+"brew:bat" = "latest"
+"brew:eza" = "latest"
+"brew:ripgrep" = "latest"
+# Git
+"brew:git" = "latest"
+"brew:git-delta" = "latest"
+"brew:gh" = "latest"
+"brew:glab" = "latest"
+"brew:gnupg" = "latest"
+# Dev
+"brew:act" = "latest"
+"brew:atmos" = "latest"
+"brew:composer" = "latest"
+"brew:golangci-lint-langserver" = "latest"
+"brew:uv" = "latest"
+# Containers
+"brew:colima" = "latest"
+"brew:docker" = "latest"
+"brew:docker-buildx" = "latest"
+# Agents
+"brew:herdr" = "latest"
+"brew:pi-coding-agent" = "latest"
+"brew:can1357/tap/omp" = "latest"
+"brew:anomalyco/tap/opencode-v2" = "latest"
+# Apps
+"brew-cask:1password@beta" = "latest"
+"brew-cask:1password-cli@beta" = "latest"
+"brew-cask:claude" = "latest"
+"brew-cask:claude-code" = "latest"
+"brew-cask:cloudflare-warp@beta" = "latest"
+"brew-cask:ghostty" = { adopt = true }
+"brew-cask:herdr-app" = { adopt = true }
+"brew-cask:obsidian" = { adopt = true }
+"brew-cask:orbstack" = "latest"
+"brew-cask:sabnzbd" = "latest"
+"brew-cask:utm@beta" = "latest"
+"brew-cask:zed" = { adopt = true }
+"brew-cask:zen" = { adopt = true }
+
+# opencode-v2 ships no fish completion file: generate it
+[bootstrap.hooks.post-packages]
+description = "Generate fish completions for opencode"
+run = "mkdir -p ~/.local/share/fish/vendor_completions.d && opencode --completions fish > ~/.local/share/fish/vendor_completions.d/opencode.fish"

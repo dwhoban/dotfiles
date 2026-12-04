@@ -2,6 +2,3 @@
 go = "1.25.14"
 # No completion file ships with mise installs: generate it on each install/upgrade
 golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fish/vendor_completions.d && golangci-lint completion fish > ~/.local/share/fish/vendor_completions.d/golangci-lint.fish" }
-
-[bootstrap.packages]
-"brew:golangci-lint-langserver" = "latest"
