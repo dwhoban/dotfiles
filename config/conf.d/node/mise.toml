@@ -4,8 +4,10 @@
 description = "Tap voidzero-dev/vite-plus for Vite+ (vp)"
 run = "brew tap | grep -qx voidzero-dev/vite-plus || brew tap voidzero-dev/vite-plus https://github.com/voidzero-dev/vite-plus"
 
-[bootstrap.packages]
-"brew:voidzero-dev/vite-plus/vp" = "latest"
+
 
 [bootstrap.brew.taps]
 "voidzero-dev/vite-plus" = "https://github.com/voidzero-dev/vite-plus"
+
+[bootstrap.packages]
+"brew:voidzero-dev/vite-plus/vp" = "latest"
