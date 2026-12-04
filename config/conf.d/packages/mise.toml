@@ -8,9 +8,6 @@ terraform = "latest"
 opentofu = "latest"
 # No completion file ships with mise installs: generate it on each install/upgrade
 golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fish/vendor_completions.d && golangci-lint completion fish > ~/.local/share/fish/vendor_completions.d/golangci-lint.fish" }
-# Static global tools with no brew formula, installed through mise backends
-"pipx:trafilatura" = "latest"
-"go:github.com/hashicorp/terraform-plugin-docs/cmd/tfplugindocs" = "latest"
 
 # brew: static machine dependencies
 [bootstrap.packages]
@@ -32,15 +29,7 @@ golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fis
 "brew:glab" = "latest"
 "brew:gnupg" = "latest"
 # Dev
-"brew:act" = "latest"
-"brew:atmos" = "latest"
-"brew:composer" = "latest"
-"brew:golangci-lint-langserver" = "latest"
 "brew:uv" = "latest"
-# Containers
-"brew:colima" = "latest"
-"brew:docker" = "latest"
-"brew:docker-buildx" = "latest"
 # Agents
 "brew:herdr" = "latest"
 "brew:pi-coding-agent" = "latest"
@@ -56,10 +45,8 @@ golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fis
 "brew-cask:herdr-app" = { adopt = true }
 "brew-cask:obsidian" = { adopt = true }
 "brew-cask:orbstack" = "latest"
-"brew-cask:sabnzbd" = "latest"
 "brew-cask:utm@beta" = "latest"
 "brew-cask:zed" = { adopt = true }
-"brew-cask:zen" = { adopt = true }
 
 # opencode-v2 ships no fish completion file: generate it
 [bootstrap.hooks.post-packages]
