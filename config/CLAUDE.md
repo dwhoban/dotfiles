@@ -28,7 +28,7 @@ Run `--dry-run` before applying.
 
 - Packages: `"brew:<formula>" = "latest"` or `"brew-cask:<cask>" = ...`. Use `{ adopt = true }` for apps that were already installed by hand.
 - mise auto-resolves third-party taps at `github.com/<owner>/homebrew-<repo>`. A tap that lives at another URL needs `[bootstrap.brew.taps]."owner/repo" = "<url>"`.
-- mise evaluates tap formulae in its own Ruby sandbox, not real Homebrew. Some formulae break there: `voidzero-dev/vite-plus/vp` fails on `.presence`. In that case install from a `[bootstrap.hooks.post-packages]` hook that calls `brew` directly (see `conf.d/node/mise.toml`).
+- When a tap isn't tapped yet, mise evaluates its formula in its own Ruby sandbox, and some formulae break there (`voidzero-dev/vite-plus/vp` fails on `.presence`). Fix: a `[bootstrap.hooks.pre-packages]` hook runs `brew tap <name> <url>`, then a normal `"brew:<tap>/<formula>"` entry installs it (see `conf.d/node/mise.toml`).
 - Hooks run on every bootstrap, so guard them (`brew list --formula X >/dev/null 2>&1 || ...`). The same hook name in several `conf.d` files adds to the list instead of replacing it, so each module can own its own `post-packages` hook.
 - Completions that a tool does not ship go to `~/.local/share/fish/vendor_completions.d/`. Generate them from a `postinstall` (mise tools) or a `post-packages` hook (brew). The login shell is fish.
 - Dotfiles outside this directory are listed under `[dotfiles]` with `mode = "track"` in the module that owns them.
