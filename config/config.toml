@@ -1,9 +1,19 @@
 [settings]
 experimental = true
 
-[bootstrap.services.mise-history]
-builtin = "history-watch"
+[env]
+EDITOR = "zed --wait"
+GOPATH = "$HOME/.go"
+SSH_AUTH_SOCK = "$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+VISUAL = "zed --wait"
+XDG_CACHE_HOME = "${HOME}/.cache"
+XDG_CONFIG_HOME = "${HOME}/.config"
+XDG_DATA_HOME = "${HOME}/.local/share"
+XDG_STATE_HOME = "${HOME}/.local/state"
 
+[tools]
+gh = "latest"
+terraform = "latest"
 
 [dotfiles]
 "~/.config/fish/config.fish" = { mode = "track" }
@@ -13,18 +23,25 @@ builtin = "history-watch"
 "~/.config/git/ignore" = { mode = "track" }
 "~/.config/git/github.gitconfig" = { mode = "track" }
 "~/.config/git/gitlab.gitconfig" = { mode = "track" }
+# Public keys only; referenced by gpg.ssh.allowedSignersFile for signature checks
+"~/.ssh/allowed_signers" = { mode = "track" }
+
+
+[bootstrap.macos]
+command_line_tools = true
+
+[bootstrap.services.mise-history]
+builtin = "history-watch"
 
 # Written into a managed region of ~/.ssh/config. The Include lines above it
 # (OrbStack, Colima, 1Password) are added by those apps and stay unmanaged.
 [bootstrap.ssh.config."*"]
 identity_agent = "1password"
 
-[bootstrap.settings.git.user]
-name = "Dan Hoban"
-email = "5687870+dwhoban@users.noreply.github.com"
-signingkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKY/bdzhIh6p1ET5tEahUAF10HajmrZlmORIPLl5ednj"
-
 [bootstrap.settings.git]
+user.name = "Dan Hoban"
+user.email = "5687870+dwhoban@users.noreply.github.com"
+user.signingkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKY/bdzhIh6p1ET5tEahUAF10HajmrZlmORIPLl5ednj"
 gpg.format = "ssh"
 gpg.ssh.program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 gpg.ssh.allowedSignersFile = "~/.ssh/allowed_signers"
@@ -45,17 +62,3 @@ path = "~/.config/git/gitlab.gitconfig"
 path = "~/.config/git/github.gitconfig"
 [bootstrap.settings.git.includeIf."hasconfig:remote.*.url:https://github.com/**"]
 path = "~/.config/git/github.gitconfig"
-
-[env]
-EDITOR = "zed --wait"
-GOPATH = "$HOME/.go"
-SSH_AUTH_SOCK = "$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
-VISUAL = "zed --wait"
-XDG_CACHE_HOME = "${HOME}/.cache"
-XDG_CONFIG_HOME = "${HOME}/.config"
-XDG_DATA_HOME = "${HOME}/.local/share"
-XDG_STATE_HOME = "${HOME}/.local/state"
-
-[tools]
-gh = "latest"
-terraform = "latest"

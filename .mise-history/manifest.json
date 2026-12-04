@@ -36,6 +36,12 @@
       "autosave": true,
       "encrypt": false,
       "variants": []
+    },
+    {
+      "path": "home/.ssh/allowed_signers",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
     }
   ],
   "exclude": [],
@@ -44,6 +50,7 @@
     "home/.config/git": 448,
     "home/.config/git/github.gitconfig": 384,
     "home/.config/git/gitlab.gitconfig": 384,
-    "home/.config/git/ignore": 384
+    "home/.config/git/ignore": 384,
+    "home/.ssh": 448
   }
 }
