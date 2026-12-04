@@ -1,0 +1,27 @@
+**/.claude/settings.local.json
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Fonts
+*.ttf
+*.ttc
+*.otf
+*.eot
+*.woff
+*.woff2
+
+# Xcode
+*.xcuserdatad
+*.xcuserstate
+xcuserdata/
+
+# Worktrees
+worktrees/
+.worktrees/
