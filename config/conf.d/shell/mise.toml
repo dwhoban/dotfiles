@@ -1,7 +1,8 @@
 [dotfiles]
 "~/.config/fish/config.fish" = { mode = "track" }
 "~/.config/fish/fish_plugins" = { mode = "track" }
-"~/.config/ghostty/config" = { mode = "track"}
+"~/.config/ghostty/config" = { mode = "track" }
+"~/.config/starship.toml" = { mode = "track" }
 
 [bootstrap.packages]
 # Shells and prompt

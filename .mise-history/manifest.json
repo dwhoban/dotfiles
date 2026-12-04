@@ -44,6 +44,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/starship.toml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.ssh/allowed_signers",
       "autosave": true,
       "encrypt": false,
