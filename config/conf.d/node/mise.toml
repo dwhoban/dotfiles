@@ -6,3 +6,6 @@ run = "brew tap | grep -qx voidzero-dev/vite-plus || brew tap voidzero-dev/vite-
 
 [bootstrap.packages]
 "brew:voidzero-dev/vite-plus/vp" = "latest"
+
+[bootstrap.brew.taps]
+"voidzero-dev/vite-plus" = "https://github.com/voidzero-dev/vite-plus"
