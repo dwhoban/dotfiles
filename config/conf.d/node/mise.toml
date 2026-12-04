@@ -1,1 +1,7 @@
+# Vite+ global CLI (`vp`): official tap, per https://viteplus.dev/guide/homebrew
+# The tap repo is not named homebrew-*, so its URL must be explicit.
+[bootstrap.brew.taps]
+"voidzero-dev/vite-plus" = "https://github.com/voidzero-dev/vite-plus"
 
+[bootstrap.packages]
+"brew:voidzero-dev/vite-plus/vp" = "latest"
