@@ -1,13 +1,13 @@
 # Vite+ global CLI (`vp`): official tap, per https://viteplus.dev/guide/homebrew
-# The tap repo is not named homebrew-*, so tap it with its explicit URL before packages run.
+# Not a `brew:` package entry: mise 2026.12.2 evaluates tap formulae in its own
+# sandbox, which lacks Homebrew's `.presence` that vp.rb calls, so it always fails.
+# Move back to `"brew:voidzero-dev/vite-plus/vp" = "latest"` once mise fixes that.
+
+# The tap repo is not named homebrew-*, so tap it with its explicit URL.
 [bootstrap.hooks.pre-packages]
 description = "Tap voidzero-dev/vite-plus for Vite+ (vp)"
 run = "brew tap | grep -qx voidzero-dev/vite-plus || brew tap voidzero-dev/vite-plus https://github.com/voidzero-dev/vite-plus"
 
-
-
-[bootstrap.brew.taps]
-"voidzero-dev/vite-plus" = "https://github.com/voidzero-dev/vite-plus"
-
-[bootstrap.packages]
-"brew:voidzero-dev/vite-plus/vp" = "latest"
+[bootstrap.hooks.post-packages]
+description = "Install Vite+ (vp) with real brew"
+run = "brew list --formula vp >/dev/null 2>&1 || brew install voidzero-dev/vite-plus/vp"
