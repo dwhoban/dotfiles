@@ -12,8 +12,6 @@ golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fis
 # brew: static machine dependencies
 [bootstrap.packages]
 # Shells and prompt
-"brew:fish" = "latest"
-"brew:fisher" = "latest"
 "brew:bash" = "latest"
 "brew:zsh" = "latest"
 "brew:starship" = "latest"
@@ -23,10 +21,6 @@ golangci-lint = { version = "latest", postinstall = "mkdir -p ~/.local/share/fis
 "brew:eza" = "latest"
 "brew:ripgrep" = "latest"
 # Git
-"brew:git" = "latest"
-"brew:git-delta" = "latest"
-"brew:gh" = "latest"
-"brew:glab" = "latest"
 "brew:gnupg" = "latest"
 # Dev
 "brew:uv" = "latest"
